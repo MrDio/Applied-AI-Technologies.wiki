@@ -6,7 +6,9 @@ B.Eng. Course in
 Software Engineering and Media Informatics
 Computer Engineering, Management and Information Systems
 
-Lecture: AI Applied
+Lecture: 
+AI Applied
 
-Lecturer: Dionysios Satikidis, M.Sc. (dionysios.satikidis@gmail.com)
-          Dr. Jan Seyler, ()
+Lecturer: 
+Dionysios Satikidis, M.Sc. (dionysios.satikidis@gmail.com)
+Dr. Jan Seyler, ()
