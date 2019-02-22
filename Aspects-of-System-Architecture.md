@@ -14,3 +14,17 @@ traffic management.
 [How the Sensors work?](https://fossbytes.com/which-smartphone-sensors-how-work/)
 
 ## A sample application called Multimodal Mobility Analyser (MMA)
+
+An application called Multimodal Mobility Analyser (short MMA) should serve as an example for
+the following aspects of architecture and process model. Based on this example it should be
+monitored, how the background of different fields like digital signal processing, user Interface
+design, object-oriented programming, real-time systems etc. can have an impact to the success
+and the invention of new applications.
+The MMA is based on the idea, to detect the transportation mode (e.g. walking, biking, train, car,
+bus, subway etc.) of the Smartphone owner by using the acceleration and GPS-Sensors (see
+conceptual presentation shown in Figure 1). Future and innovative Smartphone-applications
+should use this functionality to assist users in making smarter individual transportation choices
+to collectively reduce carbon emissions in cities. Scientific realisations of this idea also focus the
+usability (e.g. application can work without a specific orientation of the Smartphone) and aspects
+of social media (e.g. users can share low carbon routes in a community) as success factors and
+enablers for such an invention2.
