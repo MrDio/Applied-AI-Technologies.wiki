@@ -8,4 +8,4 @@ gyroscope, GPS, microphone, and camera, which are enabling new sensing applicati
 a wide variety of domains like social networks, mobile health, entertainment, education and
 traffic management.
 
-![](https://www.google.de/search?q=Sensors+in+Smartphone&source=lnms&sa=X&ved=0ahUKEwjkl6fH-c7gAhVCdCsKHQCnDwgQ_AUICSgA&biw=828&bih=1385&dpr=1.3)
+![Find](https://www.google.de/search?q=Sensors+in+Smartphone&source=lnms&sa=X&ved=0ahUKEwjkl6fH-c7gAhVCdCsKHQCnDwgQ_AUICSgA&biw=828&bih=1385&dpr=1.3)
