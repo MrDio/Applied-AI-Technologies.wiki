@@ -1,4 +1,4 @@
-# Background
+## Background 
 
 Nowadays Smartphones have secured a strong place in our society. We take them everywhere
 with us, even to bed as an alarm-clock to wake up. Smartphones are already an extension of us,
@@ -12,3 +12,5 @@ traffic management.
 [Source: fossbytes.com](https://fossbytes.com/which-smartphone-sensors-how-work/)
 
 [How the Sensors work?](https://fossbytes.com/which-smartphone-sensors-how-work/)
+
+## A sample application called Multimodal Mobility Analyser (MMA)
