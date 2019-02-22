@@ -9,5 +9,5 @@ a wide variety of domains like social networks, mobile health, entertainment, ed
 traffic management.
 
 ![Smartphone Sensors](https://fossbytes.com/wp-content/uploads/2017/06/What-is-inside-a-smartphone-640x360.jpg)
-
+[Source: fossbytes.com](https://fossbytes.com/which-smartphone-sensors-how-work/)
 [How the Sensors work?](https://fossbytes.com/which-smartphone-sensors-how-work/)
