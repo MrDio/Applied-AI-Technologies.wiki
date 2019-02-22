@@ -8,4 +8,6 @@ gyroscope, GPS, microphone, and camera, which are enabling new sensing applicati
 a wide variety of domains like social networks, mobile health, entertainment, education and
 traffic management.
 
-![](https://fossbytes.com/wp-content/uploads/2017/06/What-is-inside-a-smartphone-640x360.jpg)
+![Smartphone Sensors](https://fossbytes.com/wp-content/uploads/2017/06/What-is-inside-a-smartphone-640x360.jpg)
+
+[How the Sensors work?](https://fossbytes.com/which-smartphone-sensors-how-work/)
