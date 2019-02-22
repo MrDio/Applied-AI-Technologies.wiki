@@ -1,4 +1,4 @@
-#Smartphone Sensing
+# Smartphone Sensing
 
 ## Background
 
