@@ -1,3 +1,6 @@
 First, check the Android version Huawei P8 that you were handed is running on. You can do this by going to `settings > about phone`.
 
-If you phone is still running on Android 5, then download the update.zip from [here](https://mega.nz/#!NxZVBSwL!IE_rcGPXGHpOib0peeRLw0V1cctl7mkGhNf-XY6pBpE) to your phone. After downloading, copy the file to `\dload` in the phones internal storage.
+**Step 1:** If your phone is running on a firmware version ending with anything less then B200, update the phone by downloading the update.zip from [here](https://mega.nz/#!NxZVBSwL!IE_rcGPXGHpOib0peeRLw0V1cctl7mkGhNf-XY6pBpE) to your phone. After downloading, copy the file to `\dload` in the phones internal storage.   
+After this is done, go to `settings > update` and select "Manual Update". You should see the option to update to the Firmware version B200. This is needed to then update to B370, which is based on Android 6.
+
+**Step 2:** If your phone is running on the firmware ending with B200, then just go to `settings > updater` and search for new updates. Your phone should automatically find the newest firmware (ending with B370). Download this update and install it. It takes some minutes and after that, the phone is running on Android 6 and is compatible with TensorFlow. **Congrats!**
