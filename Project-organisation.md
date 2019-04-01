@@ -36,3 +36,49 @@
 * Integrates the different parts of the documentation to a clearly structured assignment
 * Is responsible to select the interesting contents for the assignment, and the less
   interesting for the appendix
+
+## Each Team will receive:
+
+-One smartphone – Huawei P8 or XIAOMI A2 with on-board sensors and android
+-One USB-Cable for the smartphone
+-One Plug for power-socket and Boxes
+
+OR
+
+-One RPI3B+
+-One Movidius Stick
+-One USB Cable
+-One Micro-SD Card
+-One Realsense Cam + Cable
+-One RPI3 Case set
+
+AND
+
+-One account for Gmail and Google Drive
+-One account for Hackster.io
+
+## The deliverables for each Team are:
+One bound report on paper:
+- The assignment report with approximately 15 to 20 pages (This will be delivered to the
+Lectures until the last lecture).
+- The report should contain a one-page abstract
+- The report should contain the login credentials (Login, Password) of IFTTT, Losant,
+
+Gmail, Google Drive, Hackster, Particle Photon IDE, Google Drive etc. if these cloud-
+services are used and changed.
+
+- Hackster.io Blog-Entry with your project
+- The deadline will be presented in the workshop
+
+## Contents on github:
+- A copy of the assignment report as PDF and WORD to aid the plagiarism check
+- The source code of the android software (project folder (android studio)
+with all dependencies)
+- The executable of the software (APK-package)
+- The Jupyter-NB with all needed data to execute training
+
+OR
+
+- The image of RPIs Micro-SD-Card
+- The Jupyter-NB with all needed data to execute training
+- The files containing the measurement and/or training and test data collected.
