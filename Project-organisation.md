@@ -3,7 +3,7 @@
 
 ## The following team roles should exist in each team:
 
-## Project leader (one team-member)
+### Project leader (one team-member)
 * Is responsible for the intern and extern team-communication (Meetings, Presentations, Discussions)
 * Is responsible for the Project-Promotion at hackster.io
 * Coordinates the activities of the project
@@ -12,7 +12,7 @@
 * Decides which idea should be realised
 * Has the responsibility to deliver the assignment, the attachments, the smartphone, the RPI board with all components to the lecturers before closing date.
 
-## Developer
+### Developer
 * Sets up the development environment
 * Designs the architecture and implements the application
 * Decides the technology stack to be used
@@ -21,7 +21,7 @@
 * Decides which algorithms, filters, pattern recognizers should be used
 * Delegates parts of the technical review to the team-members
 
-Data Scientist
+### Data Scientist
 * Sets up the data- and analysis-environment
 * Collects and analyses the train-data and test-data
 * Specifies and evaluates tests together with the other team-members
@@ -29,7 +29,7 @@ Data Scientist
 * Discusses points of improvements in the team (quality of the results, algorithms etc.)
 * Visualises the data (charts, diagrams in Jupyter-NB)
 
-Documentation-Manager
+### Documentation-Manager
 * Is responsible for the project documentation and the quality of this
 * Specifies unique documentation and visualisation templates
 * Discusses the data to visualise with the data scientist and documents parts of the Jupyter-NB
