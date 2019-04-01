@@ -2,12 +2,12 @@ sections marked with <> should be filled out.
 
 --
 
-##Intro
+## Intro
 This project is created in context of the lecture “Applied AI” at the University of Applied Science. It covers the invention of an own ´Idea and Application from
 the scratch solving a real-world problem. In the lecture the students learn about signal
 processing, pattern recognition and scientific analysis in context of AI applications.
 
-##Smartphone Sensing Framework
+## Smartphone Sensing Framework
 The Smartphone Sensing framework (SSF) provides a collection of modules anda quick way to
 develop context aware apps on android in an experimetal way.
 
