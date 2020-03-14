@@ -1,0 +1,1 @@
+Special situations need special methons. This semesters Applied AI lecture will be pure virtual without Smartphones or Raspberry PIs. The major topic will be to Hack COVID-19 based on free COVID-19 Datasets. The starting recomending datasets are on [kaggle.com datasets](https://www.kaggle.com/datasets?search=corona). More infos will follow. Take care.
