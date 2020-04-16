@@ -27,6 +27,6 @@ Try out some awesome Colab-Notebooks:
 
 [StyleGAN2](https://colab.research.google.com/drive/1ShgW6wohEFQtqs_znMna3dzrcVoABKIH#scrollTo=4_s8h-ilzHQc)
 
-[DeepFake First Order Motion model] (https://colab.research.google.com/github/AliaksandrSiarohin/first-order-model/blob/master/demo.ipynb#scrollTo=UCMFMJV7K-ag)
+[DeepFake First Order Motion model](https://colab.research.google.com/github/AliaksandrSiarohin/first-order-model/blob/master/demo.ipynb#scrollTo=UCMFMJV7K-ag)
 
 [... and many more samples](https://www.google.com/search?rlz=1C1CHBF_deDE877DE877&biw=1920&bih=943&sxsrf=ALeKk00-6OS9pMxQRpV2ifsJzj2xKUcwQQ%3A1587062280287&ei=CKaYXq2REcm6kgWIjJ24Aw&q=colab+notebook+collection&oq=colab+notebook+colle&gs_lcp=CgZwc3ktYWIQARgAMgUIIRCgATIFCCEQoAE6BAgAEEc6AggAOgcIABAUEIcCOgUIABDLAToECAAQCjoGCAAQFhAeOggIIRAWEB0QHkodCBcSGTctMzM1ZzI4OGcxNzdnMTI5ZzM0OWcxMzRKEQgYEg03LTFnMWcxZzFnNWczUM8uWLRxYIGFAWgAcAJ4AIAB_wOIAdkXkgELMS4yLjEuNC4xLjGYAQCgAQGqAQdnd3Mtd2l6&sclient=psy-ab)
